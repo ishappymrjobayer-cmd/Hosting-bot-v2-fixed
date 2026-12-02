@@ -1,0 +1,5 @@
+pyTelegramBotAPI
+python-telegram-bot
+psutil
+flask
+requests
